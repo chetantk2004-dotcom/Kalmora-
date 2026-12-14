@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kalamora</string>
+    <string name="app_brand_full">KALAMORA – कलम की दुनिया</string>
+    <string name="app_tagline">Your Words, Your World.</string>
+    <string name="app_subtitle_hindi">कलम की दुनिया</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_my_writing">My Writing</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_create_studio">Start Writing</string>
+    <string name="home_create_shayari">Create Shayari</string>
+    <string name="home_create_shayari_sub">Poems &amp; verses</string>
+    <string name="home_create_diary">Create Diary</string>
+    <string name="home_create_diary_sub">Private journal</string>
+    <string name="home_write_book">Write a Book</string>
+    <string name="home_write_book_sub">Chapters &amp; stories</string>
+    <string name="home_writing_stats">Writing Statistics</string>
+    <string name="home_featured_categories">Featured Shayari Categories</string>
+    <string name="home_recent_writing">Recently Written</string>
+    <string name="home_see_all">See All</string>
+    <string name="home_empty_recent_title">Your blank page awaits</string>
+    <string name="home_empty_recent_body">Compose your first Shayari, write a private diary reflection, or begin a new book.</string>
+
+    <!-- My Writing -->
+    <string name="writing_title">My Writing</string>
+    <string name="writing_tab_shayari">Shayari</string>
+    <string name="writing_tab_diary">Diary</string>
+    <string name="writing_tab_books">Books</string>
+    <string name="writing_search_hint">Search titles, verses, diary, or books…</string>
+    <string name="writing_sort_label">Sort</string>
+    <string name="writing_empty_shayari_title">No Shayari yet</string>
+    <string name="writing_empty_shayari_body">Capture a couplet, ghazal, or poem in Hindi, English, Hinglish, or any language.</string>
+    <string name="writing_empty_diary_title">Your private diary is empty</string>
+    <string name="writing_empty_diary_body">Every entry stays privately on your device with its creation date saved automatically.</string>
+    <string name="writing_empty_books_title">No books started yet</string>
+    <string name="writing_empty_books_body">Draft stories, novels, or poetry anthologies with multiple chapters and export to TXT or PDF.</string>
+
+    <!-- Explore -->
+    <string name="explore_title">Explore</string>
+    <string name="explore_badge">Featured Samples • Bundled Offline</string>
+    <string name="explore_banner_title">Curated Literary Samples</string>
+    <string name="explore_banner_subtitle">Original Hindi, English &amp; Hinglish Shayari bundled offline for inspiration — not live user posts.</string>
+    <string name="explore_inspire_action">Write Similar</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty_title">No saved favorites yet</string>
+    <string name="favorites_empty_body">Tap the heart on any of your Shayari, diary entries, books, or featured samples to keep them close.</string>
+
+    <!-- Editors & Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_back">Back</string>
+    <string name="action_preview">Preview Book</string>
+    <string name="action_export_txt">Export TXT</string>
+    <string name="action_export_pdf">Export PDF</string>
+    <string name="action_add_chapter">Add Chapter</string>
+    <string name="action_add_category">Add Custom Category</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_title_required">Please enter a title before saving.</string>
+    <string name="error_content_required">Please write some content before saving.</string>
+    <string name="error_category_required">Please enter a category name.</string>
+    <string name="error_language_required">Please enter a language name.</string>
+    <string name="msg_copied">Copied to clipboard</string>
+    <string name="msg_saved">Saved locally on device</string>
+    <string name="msg_draft_autosaved">Draft autosaved</string>
+    <string name="msg_deleted">Deleted</string>
+    <string name="msg_export_success">Export completed successfully</string>
+    <string name="msg_export_failed">Could not export file</string>
+
+    <!-- Settings & Privacy -->
+    <string name="settings_title">Profile &amp; Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_dark_theme">Dark Theme (Obsidian &amp; Gold)</string>
+    <string name="settings_light_theme">Light Theme (Warm Parchment)</string>
+    <string name="settings_writing_prefs">Writing Preferences</string>
+    <string name="settings_language">Default Writing Language</string>
+    <string name="settings_text_size">Editor &amp; Reading Text Size</string>
+    <string name="settings_export_section">Backup &amp; Export</string>
+    <string name="settings_export_all_txt">Export All Writing (TXT)</string>
+    <string name="settings_export_all_pdf">Export All Writing (PDF)</string>
+    <string name="settings_about_section">About &amp; Privacy</string>
+    <string name="settings_app_info">App Information</string>
+    <string name="settings_privacy_info">Privacy Information</string>
+    <string name="privacy_summary">100% Offline &amp; Private. All Shayari, personal diary entries, books, and preferences are stored exclusively on your device using Room Database and DataStore. Kalamora never uploads your writing, requires no account, and uses zero external servers or trackers.</string>
+    <string name="app_info_summary">Kalamora – कलम की दुनिया (v1.0)\nYour Words, Your World.\n\nA native offline multilingual creative writing studio for Shayari, poetry, personal diaries, stories, and complete books.</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Confirm Deletion</string>
+    <string name="dialog_delete_shayari_body">Delete this Shayari permanently from your device? This action cannot be undone.</string>
+    <string name="dialog_delete_diary_body">Delete this diary entry permanently from your device? This action cannot be undone.</string>
+    <string name="dialog_delete_book_body">Delete this book and all of its chapters permanently? This action cannot be undone.</string>
+    <string name="dialog_delete_chapter_body">Delete this chapter permanently? This action cannot be undone.</string>
+</resources>

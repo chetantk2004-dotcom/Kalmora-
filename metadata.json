@@ -1,0 +1,6 @@
+{
+  "name": "Kalamora",
+  "description": "Kalamora – कलम की दुनिया. Offline Hindi, English, and multilingual creative writing studio for Shayari, poems, personal diaries, stories, and complete books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
